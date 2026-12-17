@@ -22,6 +22,10 @@ jobs:
             fork_branch: opencraft/verawood
             upstream_repo: openedx/openedx-platform
             upstream_branch: release/verawood
+          - fork_repo: open-craft/openedx-platform
+            fork_branch: ayce/verawood
+            upstream_repo: openedx/openedx-platform
+            upstream_branch: release/verawood
 
     runs-on: ubuntu-latest
     env:
